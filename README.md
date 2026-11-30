@@ -4,6 +4,9 @@ I’m a bit of a radio geek, and I’ve been putting this list together for year
 
 If a numeric ID (also called a UID) pops up on your scanner, you can look it up here to see which vehicle, portable radio or other unit it’s associated with. This is an unofficial reference and some entries may be incomplete or out of date.
 
+## Scanner guides
+
+- [How to display and name Unit IDs on a Uniden scanner](guides/uniden-unit-ids.md)
 
 ## How to contribute
 
